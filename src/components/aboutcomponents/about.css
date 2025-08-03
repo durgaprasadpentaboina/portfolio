@@ -1,0 +1,140 @@
+/* Main container */
+.about {
+  min-height: 100vh;
+  background-color: #0B0F19;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 2rem 1rem;
+}
+
+/* About Section */
+.about-section {
+  width: 100%;
+  max-width: 64rem;
+  background-color: #1C2431;
+  margin: 0 auto 2rem;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin-top: 5rem;
+}
+
+.about-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: white;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.about-text {
+  color: white;
+  font-size: 1.1rem;
+  line-height: 1.9;
+  margin: 0;
+  padding: 0;
+  text-align: justify;
+}
+
+/* Education Section */
+.education-section {
+  width: 100%;
+  background-color: #0B0F19;
+  padding: 4rem 1rem;
+}
+
+.education-container {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.education-heading {
+  font-size: 2rem;
+  font-weight: 600;
+  color: white;
+  text-align: center;
+}
+
+.education-list {
+  margin-top: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.education-card {
+  background-color: #1C2431;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  transition: box-shadow 0.3s ease;
+}
+
+.education-degree {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: white;
+}
+
+.education-institution {
+  font-size: 1rem;
+  color: white;
+}
+
+.education-year {
+  font-size: 0.875rem;
+  color: white;
+}
+
+.education-description {
+  margin-top: 0.75rem;
+  font-size: 1rem;
+  color: white;
+}
+
+
+/* ------------------ */
+/* 🔽 Responsive Design 🔽 */
+/* ------------------ */
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 1rem;
+    width: 90%;
+    margin-right: 3rem;
+    margin-left: 3rem;
+  }
+
+  .about-text {
+    font-size: 1rem;
+  }
+  .education-section{
+    padding-top: 0.7rem;
+  }
+  .education-card {
+    padding: 1rem;
+  }
+
+  .education-heading {
+    font-size: 2rem;
+  }
+
+  .education-degree {
+    font-size: 1.25rem;
+  }
+
+  .education-institution {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .about-section {
+    padding: 2rem 3rem;
+  }
+
+  .about-text {
+    padding: 0;
+  }
+}

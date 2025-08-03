@@ -1,0 +1,89 @@
+.project-main-container{
+  padding-top: 4.5%;
+  padding-bottom: 10%;
+}
+.project-card {
+  background-color: #1C2431; /* dark navy */
+  color: #f1f5f9;            /* light slate */
+  border-radius: 1rem;
+  margin: 1rem auto;
+  font-family: 'Segoe UI', sans-serif;
+  max-width: 64rem; /* 1024px */
+  padding-top: 1%;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 0.5rem 1.2rem rgba(0, 0, 0, 0.1);
+}
+
+.project-title {
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+  text-align: center;
+  margin-top: 0rem;
+}
+
+.project-description {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.tech-title {
+  font-size: 1.125rem;
+  margin-bottom: 0.5rem;
+  color: white; /* amber */
+}
+
+.tech-list {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.project-note {
+  font-style: italic;
+  color: #94a3b8;
+  text-align: justify;
+  font-size: 0.95rem;
+}
+/* Media Queries for Responsive Layout */
+@media screen and (max-width: 48rem) { /* 768px */
+  .project-card {
+    padding: 1.125rem;
+    width: 80%;
+    margin-left: 6%;
+    margin-right: 9%;
+  }
+
+  .project-title {
+    font-size: 1.25rem;
+  }
+
+  .project-description,
+  .tech-list,
+  .project-note {
+    font-size: 0.9375rem;
+  }
+}
+
+@media screen and (max-width: 30rem) { /* 480px */
+  .project-main-container{
+    padding-top: 18%;
+  }
+  .project-card {
+    padding-top: 1rem;
+  }
+
+  .project-title {
+    font-size: 1.5rem;
+  }
+
+  .project-description,
+  .tech-list,
+  .project-note {
+    font-size: 0.875rem;
+  }
+}

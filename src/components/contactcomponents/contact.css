@@ -1,0 +1,129 @@
+/* Main Container */
+.contact-main-container {
+  padding-top: 5%;
+  padding-bottom: 5%;
+}
+
+.contact-container {
+  background-color: #1C2431;
+  color: #f1f5f9;
+  border-radius: 1rem;
+  margin: 1rem auto;
+  font-family: 'Segoe UI', sans-serif;
+  max-width: 64rem;
+  padding: 2rem;
+  box-shadow: 0 0.5rem 1.2rem rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.contact-title {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: white;
+}
+
+/* Contact Info */
+.contact-details p {
+  font-size: 1rem;
+  margin: 10px 0;
+  color: white;
+}
+
+.contact-details a {
+  color: #0B0F19;
+  text-decoration: none;
+}
+
+.contact-details a:hover {
+  text-decoration: underline;
+}
+
+/* Form Group */
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.875rem;
+  margin-bottom: 6px;
+  color: white;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #0B0F19;
+  border-radius: 0.25rem;
+  font-size: 1rem;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.form-group textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+/* Submit Button */
+.submit-button {
+  width: 100%;
+  padding: 12px;
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 0.25rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+  background-color: black;
+  color: white;
+}
+
+/* Status Message */
+.status-message {
+  margin-top: 1rem;
+  text-align: center;
+  font-weight: bold;
+}
+
+.status-message.success {
+  color: green;
+}
+
+.status-message.error {
+  color: red;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-main-container {
+    padding-top: 20%;
+    padding-bottom: 60%;
+  }
+
+  .contact-container {
+    margin: 1.5rem 1rem;
+    padding: 1rem;
+  }
+
+  .contact-title {
+    font-size: 1.25rem;
+  }
+
+  .form-group label,
+  .form-group input,
+  .form-group textarea {
+    font-size: 0.85rem;
+  }
+
+  .submit-button {
+    width: 100%;
+  }
+}
