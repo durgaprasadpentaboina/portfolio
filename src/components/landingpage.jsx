@@ -37,7 +37,7 @@ const Landing = () => {
           <p>I'm a passionate computer science student with a strong interest in web development and programming.
              I enjoy building responsive websites and learning new technologies to improve my skills.</p>
           <div className="buttons">
-            <button className="btn-primary" onClick={() => window.open('/prasadresume.pdf', '_blank')}>Resume</button>
+            <button className="btn-primary" onClick={() => window.open('/prasadsresume.pdf', '_blank')}>Resume</button>
             <button className="btn-link" onClick={() => scrollToSection(contactRef)}>Contact Me!</button>
           </div>
         </div>
